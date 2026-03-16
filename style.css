@@ -1,0 +1,635 @@
+@font-face {
+    font-family: "SpotifyMix";
+    /* set name */
+    font-weight: 400;
+    src: url(./fonts/SpotifyMix-Regular.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "SpotifyMix";
+    /* set name */
+    font-weight: 500;
+    src: url(./fonts/SpotifyMix-Medium.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "SpotifyMix";
+    /* set name */
+    font-weight: 700;
+    src: url(./fonts/SpotifyMix-Bold.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "SpotifyMix";
+    /* set name */
+    font-weight: 800;
+    src: url(./fonts/SpotifyMix-Extrabold.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "SpotifyMix";
+    /* set name */
+    font-weight: 900;
+    src: url(./fonts/SpotifyMix-Black.ttf) format("truetype");
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "SpotifyMix", sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 2420px;
+    margin: 0 auto;
+}
+
+.main-page {
+    background-color: #000;
+}
+
+header.header-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 8px 8px 8px 25px;
+    position: sticky;
+    width: 100%;
+    top: 0;
+    background-color: #000;
+    z-index: 9999;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    width: 50%;
+    gap: 30px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: end;
+    gap: 30px;
+}
+
+.Sign-log {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-logo svg {
+    fill: #fff;
+    cursor: pointer;
+}
+
+.header-input-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+
+.header-home-logo {
+    height: 48px;
+    width: 48px;
+    background-color: #1f1f1f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.header-home-logo:hover {
+    background-color: #2a2a2a;
+}
+
+.header-home-logo svg {
+    fill: #fff;
+    height: 24px;
+    width: 48px;
+}
+
+.header-input {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    max-width: 474px;
+}
+
+.header-input input[type="text"] {
+    background-color: #1F1F1F;
+    border: 0;
+    padding: 12px 96px 12px 48px;
+    width: 100%;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #fff;
+    outline: none;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.header-input input[type="text"]:hover,
+.header-input input[type="text"]:focus {
+    background-color: #2a2a2a !important;
+    box-shadow: inset 0 0 0 1px hsla(0, 0%, 100%, .1) !important;
+}
+
+.header-input input::placeholder {
+    color: #b3b3b3;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.search-icon {
+    position: absolute;
+    left: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-icon svg {
+    fill: rgb(179, 179, 179);
+    height: 24px;
+    width: 24px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-icon svg:hover {
+    fill: #fff;
+}
+
+.browse-icon {
+    right: 15px;
+    position: absolute;
+    padding-left: 10px;
+    border-left: 1px solid #b3b3b3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.browse-icon svg {
+    fill: #b3b3b3;
+    height: 23px;
+    width: 30px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.browse-icon svg:hover {
+    fill: #fff;
+}
+
+.user-help-link {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.user-help-link a {
+    text-decoration: none;
+    color: #b3b3b3;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.user-help-link a:hover {
+    color: #fff;
+}
+
+.line-icon {
+    height: 25px;
+    width: 1px;
+    background-color: #fff;
+}
+
+.install-link a {
+    text-decoration: none;
+    color: #b3b3b3;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.install-link a span {
+    display: flex;
+    align-items: center;
+
+}
+
+.install-link a:hover,
+.install-link a:hover svg {
+    color: #fff;
+    fill: #fff;
+}
+
+.Sign-log .sing a {
+    color: #b3b3b3;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    transition: 0.2s;
+    text-decoration: none;
+}
+
+.Sign-log .sing a:hover {
+    color: #fff;
+}
+
+.Sign-log .log a {
+    background-color: #fff;
+    /* padding: 14px 32px; */
+    width: 108px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 700;
+    color: #000;
+    text-decoration: none;
+}
+
+.install-link a svg {
+    height: 16px;
+    width: 16px;
+    fill: #b3b3b3;
+    transition: 0.2s;
+}
+
+/* ======================
+        left
+========================= */
+
+.content-main {
+    display: flex;
+    padding: 0 8px 8px;
+    gap: 10px;
+}
+
+.content-left {
+    width: 100%;
+    max-width: 23%;
+    background-color: #121212;
+    border-radius: 10px;
+    position: sticky;
+    top: 64px;
+    height: calc(100vh - 72px);
+    overflow: auto;
+}
+
+.library-hading {
+    display: flex;
+    justify-content: space-between;
+    height: 70px;
+    background-color: #121212;
+    border-radius: 10px 10px 0 0;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    box-shadow: 0px 3px 25px #000;
+}
+
+.library-hading h1 {
+    color: #fff;
+    font-size: 16px;
+}
+
+.library-add-icon:hover svg {
+    fill: #fff;
+}
+
+.library-add-icon:hover {
+    background-color: #1F1F1F;
+}
+
+.library-add-icon {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.library-hading svg {
+    fill: rgb(179, 179, 179);
+    height: 16px;
+    width: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.library-box {
+    background-color: #1F1F1F;
+    padding: 16px 20px;
+    border-radius: 8px;
+}
+
+.library-box p {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.library-box span {
+    color: #dddddd;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.library-box a {
+    text-decoration: none;
+    color: #000;
+    padding: 6px 16px;
+    background-color: #fff;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.library-box-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 8px;
+    margin-top: 20px;
+}
+
+/* =======================
+======================= */
+
+.content-right {
+    background-color: #121212;
+    flex: 1;
+    border-radius: 10px;
+    padding: 28px 0 100px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    overflow-y: auto;
+    height: calc(100vh - 72px);
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.title h1 {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.title h1:hover {
+    text-decoration: underline;
+}
+
+.title p {
+    color: #b3b3b3;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    cursor: pointer;
+    position: absolute;
+    right: 050px;
+}
+
+.title p:hover {
+    text-decoration: underline;
+}
+
+.crad-flex {
+    display: flex;
+}
+
+.card {
+    width: 177px;
+    padding: 12px;
+    border-radius: 6px;
+    transition: 0.1s;
+    cursor: pointer;
+}
+
+.card:hover {
+    background-color: #1A1A1A;
+}
+
+.crad-imag {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.crad-imag img {
+    width: 152px;
+    height: 152px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.crad-imag::before {
+    content: " ";
+    position: absolute;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="800px" width="800px" version="1.1" id="Capa_1" viewBox="0 0 32 32" xml:space="preserve"><g><g id="play"><polygon style="fill:%23030104;" points="4,0 28,16 4,32 "/></g></g></svg>');
+    background-repeat: no-repeat;
+    background-position: 17px 15px;
+    background-size: 18px;
+    height: 48px;
+    width: 48px;
+    bottom: 10px;
+    right: 5px;
+    background-color: rgb(30, 215, 96);
+    border-radius: 50%;
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+    display: none;
+    transition: 1s;
+}
+
+.card:hover .crad-imag::before {
+    display: block;
+}
+
+
+
+.song-name {
+    color: #fff;
+    font-size: 15px;
+}
+
+.song-name:hover {
+    text-decoration: underline;
+}
+
+.singer-name {
+    color: #b3b3b3;
+    font-size: 12px;
+}
+
+.singer-name:hover {
+    text-decoration: underline;
+}
+
+.popular-artists img {
+    border-radius: 50%;
+}
+
+.crad-flex {
+    overflow-x: auto;
+}
+
+.crad-flex::-webkit-scrollbar,
+.content-left::-webkit-scrollbar,
+.content-right::-webkit-scrollbar {
+    width: 0px;
+}
+
+/* ===============================
+.advantages-text::-webkit-scrollbar{
+    width: 4px;
+}
+.advantages-text::-webkit-scrollbar-thumb{
+    background: #000000;
+    border-radius: 10px;;
+}
+.advantages-text::-webkit-scrollbar-track{
+    background: #00000033;
+} 
+ =============================== */
+
+
+@media(max-width:1024px) {
+    header.header-main {
+        flex-direction: column;
+        padding: 8px;
+    }
+
+    .header-left {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .header-input {
+        max-width: 850px;
+    }
+
+    .content-left {
+        display: none;
+    }
+
+    .title h1 {
+        padding-right: 70px;
+    }
+
+    .content-right {
+        height: calc(100vh - 140px);
+    }
+}
+
+@media(max-width:767px) {
+    .user-help-link {
+        flex-direction: column;
+        gap: 0px;
+    }
+
+    .Sign-log {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .header-right {
+        gap: 15px;
+    }
+
+    .line-icon {
+        height: 56px;
+    }
+
+    .Sign-log .log a {
+        width: 80px;
+        height: 20px;
+        font-size: 12px;
+    }
+
+    .user-help-link a {
+        font-size: 12px;
+    }
+
+    .install-link a {
+        font-size: 12px;
+    }
+
+    .title p {
+        right: 15px;
+    }
+
+    .card {
+        width: 140px;
+    }
+
+    .crad-imag img {
+        width: 116px;
+        height: 116px;
+    }
+
+    .content-right {
+        padding: 15px 0 100px 15px;
+        gap: 25px;
+    }
+
+    .title h1 {
+        font-size: 20px;
+    }
+
+    .title {
+        margin-bottom: 5px;
+    }
+
+    .song-name {
+        font-size: 12px;
+    }
+
+    .title p {
+        font-size: 13px;
+    }
+
+    .crad-imag::before {
+        background-position: 14px 11px;
+        height: 40px;
+        width: 40px;
+    }
+
+    .content-right {
+        height: calc(100vh - 152px);
+    }
+}
